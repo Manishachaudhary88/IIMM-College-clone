@@ -1,0 +1,95 @@
+body {
+  overflow-x: hidden;
+  font-family: "Rubik", sans-serif;
+}
+
+.nav-link {
+  font-weight: 1px;
+  color: white;
+}
+
+.bdr {
+  border-left: 7px solid #0D6EFD;
+}
+
+.bdrw {
+  border-left: 7px solid white;
+}
+
+.dropdown-menu {
+  background-color: black;
+  border-radius: 0px;
+}
+
+.dropdown-menu a {
+  color: white;
+}
+
+.c {
+  background-color: #F7EFE5;
+}
+
+/* swiper */
+swiper-container {
+  width: 100%;
+  /* height: 80%; */
+  margin: 20px auto;
+}
+
+swiper-slide {
+  text-align: center;
+  font-size: 18px;
+  /* background: white; */
+  display: flex;
+  justify-content: center;
+  /* align-items: center; */
+}
+
+swiper-slide img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.append-buttons {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.append-buttons button {
+  display: inline-block;
+  cursor: pointer;
+  border: 1px solid #007aff;
+  color: #007aff;
+  text-decoration: none;
+  padding: 4px 10px;
+  border-radius: 4px;
+  margin: 0 10px;
+  font-size: 13px;
+}
+
+/*  */
+.bu {
+  list-style-type: none;
+  padding: 5px 0px;
+}
+
+.bu a {
+  color: white;
+}
+
+.redbdr::after {
+  height: 2px;
+  width: 50px;
+  background-color: red;
+  position: absolute;
+  z-index: 2;
+}
+
+.cbanner {
+  background: linear-gradient(0deg, rgba(0, 0, 0, 0.1), rgba(0, 0, 0, 0.1)), url('../images/Contactbanner.jpg');
+  background-repeat: no-repeat;
+  background-size: cover;
+  height: 350px;
+}
